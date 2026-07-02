@@ -1,0 +1,35 @@
+{
+  "name": "bt-nhom-3-erc20-testnet",
+  "version": "1.0.0",
+  "description": "Bai tap nhom 3: GreenCampus Credit ERC-20 loyalty token for sustainable campus rewards on Sepolia testnet.",
+  "type": "module",
+  "main": "hardhat.config.js",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test mocha",
+    "deploy:sepolia": "hardhat run scripts/deploy.js --network sepolia",
+    "interact:sepolia": "hardhat run scripts/interact.js --network sepolia",
+    "frontend": "npm run dev --prefix frontend",
+    "frontend:build": "npm run build --prefix frontend"
+  },
+  "keywords": [
+    "solidity",
+    "hardhat",
+    "erc20",
+    "sepolia"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-ethers": "^4.0.13",
+    "@nomicfoundation/hardhat-mocha": "^3.0.21",
+    "chai": "^6.2.2",
+    "dotenv": "^17.4.2",
+    "hardhat": "^3.9.0",
+    "mocha": "^11.7.6",
+    "solc": "^0.8.20"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.6.1"
+  }
+}
