@@ -1,6 +1,9 @@
-node_modules/
-cache/
-artifacts/
-deployments/
-.env
-.vercel
+**/node_modules/
+**/venv/
+**/cache/
+**/artifacts/
+**/deployments/
+**/.env
+**/.vercel
+**/__pycache__/
+*.pyc

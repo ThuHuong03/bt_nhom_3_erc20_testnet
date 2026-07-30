@@ -46,19 +46,26 @@ Truong dai hoc muon khuyen khich sinh vien tham gia hanh vi ben vung: di xe dap,
 
 ## Cau truc
 
+Tat ca path trong README nay tinh tu root `nhom_3/`.
+
 ```text
-bt_nhom_3_erc20_testnet/
-├─ contracts/
-│  └─ GreenCampusCredit.sol
-├─ scripts/
-│  ├─ deploy.js
-│  └─ interact.js
-├─ test/
-│  └─ GreenCampusCredit.test.js
-├─ ECR20.sol
-├─ hardhat.config.js
-├─ package.json
-└─ .env.example
+nhom_3/
+├─ bt_nhom_1/          # Bai tap nhom 1
+├─ bt_nhom_2/          # Bai tap nhom 2
+├─ bt_nhom_3/          # Bai tap nhom 3
+└─ bt_nhom_4/          # ERC-20 DApp (git repo)
+   ├─ contracts/
+   │  └─ GreenCampusCredit.sol
+   ├─ frontend/
+   ├─ scripts/
+   │  ├─ deploy.js
+   │  └─ interact.js
+   ├─ test/
+   │  └─ GreenCampusCredit.test.js
+   ├─ ECR20.sol
+   ├─ hardhat.config.js
+   ├─ package.json
+   └─ .env.example
 ```
 
 ## Token
